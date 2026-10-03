@@ -1,0 +1,36 @@
+{
+  "name": "digitax-dgii-validador",
+  "version": "1.0.0",
+  "description": "Validador oficial de RNC, Cédula y Comprobantes Fiscales (NCF y e-CF Ley 32-23) de la DGII en República Dominicana por DiGitax",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cnlorama-cpu/digitax-dgii-validador.git"
+  },
+  "keywords": [
+    "dgii",
+    "rnc",
+    "cedula",
+    "ncf",
+    "ecf",
+    "e-cf",
+    "republica-dominicana",
+    "dominican-republic",
+    "impuestos",
+    "ley-32-23",
+    "facturacion-electronica",
+    "606",
+    "607",
+    "digitax"
+  ],
+  "author": "DiGitax LLC <contacto@digitax.do> (https://digitax.do)",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/cnlorama-cpu/digitax-dgii-validador/issues"
+  },
+  "homepage": "https://digitax.do/guia-fiscal-dgii.html"
+}
