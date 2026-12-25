@@ -49,7 +49,9 @@ const TIPOS_ECF = {
  */
 function limpiarCadena(valor) {
   if (valor === null || valor === undefined) return '';
-  return String(valor).trim().replace(/[-\s]/g, '');
+  const raw = String(valor);
+  if (raw.length > 64) return '';
+  return raw.trim().replace(/[-\s]/g, '');
 }
 
 /**
@@ -183,6 +185,12 @@ function validarNCF(ncf) {
 
   const tipoCodigo = match[1];
   const secuencia = match[2];
+  if (parseInt(secuencia, 10) < 1) {
+    return {
+      valido: false,
+      error: 'Secuencia inválida. La secuencia numérica de un NCF debe ser mayor o igual a 1.'
+    };
+  }
 
   return {
     valido: true,
@@ -226,6 +234,12 @@ function validarECF(ecf) {
 
   const tipoCodigo = match[1];
   const secuencia = match[2];
+  if (parseInt(secuencia, 10) < 1) {
+    return {
+      valido: false,
+      error: 'Secuencia inválida. La secuencia numérica de un e-CF debe ser mayor o igual a 1.'
+    };
+  }
 
   return {
     valido: true,
